@@ -167,6 +167,20 @@ Hooks.on("dropActorSheetData", async (actor, sheet, data) => {
   if (headquarter.type === "headquarter") sheet._dropHeadquarter(headquarter);
 });
 
+Hooks.once('yzeCombatReady', async (yzec) => {
+
+  // You can also define more settings.
+  await yzec.register({
+    // Sets the value that defines the speed of the combatant.
+    actorSpeedAttribute: 'system.initiative.keep',
+    actorDrawSizeAttribute: 'system.initiative.draw',
+    duplicateCombatantOnCombatStart: true,
+    initResetDeckOnCombatStart: true,
+    initAutoDraw: true,
+    slowAndFastActions: true,
+  });
+});
+
 Hooks.on("yze-combat.fast-action-button-clicked", async function (data) {
   await conditions.onActionCondition(data);
 });

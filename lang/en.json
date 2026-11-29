@@ -259,5 +259,6 @@
   "CHANGELOG.ADDED": "added",
   "CHANGELOG.REMOVED": "removed",
   "STARTING_EQUIP.TITLE": "Delete Starting Equipment?",
-  "STARTING_EQUIP.CONTENT": "This is a equipment that is marked as part of the Starting Equipment for this actor. Are you sure you want to delete it?"
+  "STARTING_EQUIP.CONTENT": "This is a equipment that is marked as part of the Starting Equipment for this actor. Are you sure you want to delete it?",
+  "INITIATIVE_CARDS": "Initiative Cards (draw/keep)"
 }
