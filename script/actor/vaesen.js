@@ -97,7 +97,7 @@ export class VaesenActor extends Actor {
 
   async toggleStatusEffect(statusId, options) {
     // console.log("statusID: ", statusId);
-    if (this.type != "vaesen")
+    if (this.type != "vaesen" || statusId == "slowAction" || statusId == "fastAction")
       return await super.toggleStatusEffect(statusId, options);
 
     await conditions.onVaesenCondition(this, statusId);
